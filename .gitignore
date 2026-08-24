@@ -1,2 +1,16 @@
-/.venv
-.gitignore
+# Ambiente virtual
+.venv/
+venv/
+
+# Cache Python
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Variáveis de ambiente / segredos
+.env
+
+# Sistema
+.DS_Store
